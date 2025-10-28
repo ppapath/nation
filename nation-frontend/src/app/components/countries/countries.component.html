@@ -1,0 +1,41 @@
+<div>
+  <h1>Countries List</h1>
+  <p><a routerLink="/">← Back to Home</a></p>
+
+  <!-- Loading message -->
+  <div *ngIf="loading">
+    <p>Loading countries...</p>
+  </div>
+
+  <!-- Error message -->
+  <div *ngIf="error && !loading">
+    <p style="color: red;">Error: {{ error }}</p>
+    <button (click)="loadCountries()">Try Again</button>
+  </div>
+
+  <!-- Countries list -->
+  <div *ngIf="!loading && !error && countries.length > 0">
+    <p>Total countries: {{ countries.length }}</p>
+    
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Area</th>
+          <th>Country Code</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let country of countries">
+          <td><a [routerLink]="['/country', country.countryId]">{{ country.name }}</a></td>
+          <td>{{ formatArea(country.area) }}</td>
+          <td>{{ country.countryCode2 }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div *ngIf="!loading && !error && countries.length === 0">
+    <p>No countries found.</p>
+  </div>
+</div>

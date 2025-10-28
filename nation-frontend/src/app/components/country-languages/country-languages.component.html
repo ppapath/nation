@@ -1,0 +1,40 @@
+<div>
+  <h1>Languages in {{ countryName }}</h1>
+  <p><a routerLink="/countries">← Back to Countries List</a></p>
+
+  <!-- Loading message -->
+  <div *ngIf="loading">
+    <p>Loading languages...</p>
+  </div>
+
+  <!-- Error message -->
+  <div *ngIf="error && !loading">
+    <p style="color: red;">Error: {{ error }}</p>
+    <button (click)="loadLanguages()">Try Again</button>
+  </div>
+
+  <!-- Languages list -->
+  <div *ngIf="!loading && !error && languages.length > 0">
+    <p>Total languages: {{ languages.length }}</p>
+    
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Language</th>
+          <th>Official</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let language of languages; trackBy: trackByLanguageName">
+          <td>{{ language.languageName }}</td>
+          <td>{{ language.official ? 'Yes' : 'No' }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- No languages message -->
+  <div *ngIf="!loading && !error && languages.length === 0">
+    <p>No languages found for this country.</p>
+  </div>
+</div>

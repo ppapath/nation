@@ -1,0 +1,49 @@
+<div>
+  <h1>Country Statistics</h1>
+  <p><a routerLink="/">← Back to Home</a></p>
+  <p><em>Showing the record with maximum GDP per population ratio for each country</em></p>
+
+  <!-- Loading message -->
+  <div *ngIf="loading">
+    <p>Loading country statistics...</p>
+  </div>
+
+  <!-- Error message -->
+  <div *ngIf="error && !loading">
+    <p style="color: red;">Error: {{ error }}</p>
+    <button (click)="loadCountryStats()">Try Again</button>
+  </div>
+
+  <!-- Country stats table -->
+  <div *ngIf="!loading && !error && countryStats.length > 0">
+    <p>Total countries: {{ countryStats.length }}</p>
+    
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Country Code 3</th>
+          <th>Year</th>
+          <th>Population</th>
+          <th>GDP</th>
+          <th>GDP per Population</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let stat of countryStats; trackBy: trackByCountryName">
+          <td>{{ stat.name }}</td>
+          <td>{{ stat.countryCode3 }}</td>
+          <td>{{ stat.year }}</td>
+          <td>{{ formatNumber(stat.population) }}</td>
+          <td>{{ formatCurrency(stat.gdp) }}</td>
+          <td>{{ formatGdpPerPopulation(stat) }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- No data message -->
+  <div *ngIf="!loading && !error && countryStats.length === 0">
+    <p>No country statistics found.</p>
+  </div>
+</div>
