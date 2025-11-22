@@ -1,0 +1,210 @@
+<div class="country-overview-container">
+  <!-- Header -->
+  <div class="header">
+    <h2>Country Overview</h2>
+    <p>View comprehensive country statistics with continent, region, and economic data</p>
+  </div>
+
+  <!-- Search Filters -->
+  <div class="filter-section">
+    <div class="filter-row">
+      <div class="filter-group">
+        <label for="region-select">Region:</label>
+        <select id="region-select" class="form-select">
+          <option value="">All Regions</option>
+          <option value="western-europe">Western Europe</option>
+          <option value="eastern-europe">Eastern Europe</option>
+          <option value="north-america">North America</option>
+          <option value="south-america">South America</option>
+          <option value="asia">Asia</option>
+          <option value="africa">Africa</option>
+          <option value="oceania">Oceania</option>
+          <option value="middle-east">Middle East</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="date-from">Year From:</label>
+        <input type="number" id="date-from" class="form-input" placeholder="2000" min="1950" max="2025">
+      </div>
+
+      <div class="filter-group">
+        <label for="date-to">Year To:</label>
+        <input type="number" id="date-to" class="form-input" placeholder="2024" min="1950" max="2025">
+      </div>
+
+      <div class="filter-group">
+        <button class="btn btn-primary">Apply Filters</button>
+        <button class="btn btn-secondary">Reset</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Results Summary -->
+  <div class="results-summary">
+    <span class="results-count">Showing 15 of 195 countries</span>
+  </div>
+
+  <!-- Data Table -->
+  <div class="table-container">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th class="sortable">Continent <span class="sort-icon">↕</span></th>
+          <th class="sortable">Region <span class="sort-icon">↕</span></th>
+          <th class="sortable">Country <span class="sort-icon">↕</span></th>
+          <th class="sortable">Year <span class="sort-icon">↕</span></th>
+          <th class="sortable">Population <span class="sort-icon">↕</span></th>
+          <th class="sortable">GDP (USD) <span class="sort-icon">↕</span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Europe</td>
+          <td>Western Europe</td>
+          <td>Germany</td>
+          <td>2023</td>
+          <td>83,294,633</td>
+          <td>$4,259,934,911,821</td>
+        </tr>
+        <tr>
+          <td>Europe</td>
+          <td>Western Europe</td>
+          <td>France</td>
+          <td>2023</td>
+          <td>68,051,000</td>
+          <td>$2,940,428,710,072</td>
+        </tr>
+        <tr>
+          <td>Europe</td>
+          <td>Western Europe</td>
+          <td>United Kingdom</td>
+          <td>2023</td>
+          <td>67,736,802</td>
+          <td>$3,131,378,048,651</td>
+        </tr>
+        <tr>
+          <td>North America</td>
+          <td>North America</td>
+          <td>United States</td>
+          <td>2023</td>
+          <td>331,893,745</td>
+          <td>$25,462,700,000,000</td>
+        </tr>
+        <tr>
+          <td>North America</td>
+          <td>North America</td>
+          <td>Canada</td>
+          <td>2023</td>
+          <td>38,388,419</td>
+          <td>$2,139,840,000,000</td>
+        </tr>
+        <tr>
+          <td>Asia</td>
+          <td>Eastern Asia</td>
+          <td>China</td>
+          <td>2023</td>
+          <td>1,412,175,000</td>
+          <td>$17,734,062,645,371</td>
+        </tr>
+        <tr>
+          <td>Asia</td>
+          <td>Eastern Asia</td>
+          <td>Japan</td>
+          <td>2023</td>
+          <td>125,584,838</td>
+          <td>$4,940,877,780,755</td>
+        </tr>
+        <tr>
+          <td>Asia</td>
+          <td>Southern Asia</td>
+          <td>India</td>
+          <td>2023</td>
+          <td>1,380,004,385</td>
+          <td>$3,385,090,000,000</td>
+        </tr>
+        <tr>
+          <td>South America</td>
+          <td>South America</td>
+          <td>Brazil</td>
+          <td>2023</td>
+          <td>215,313,498</td>
+          <td>$2,055,505,502,225</td>
+        </tr>
+        <tr>
+          <td>South America</td>
+          <td>South America</td>
+          <td>Argentina</td>
+          <td>2023</td>
+          <td>45,376,763</td>
+          <td>$487,227,000,000</td>
+        </tr>
+        <tr>
+          <td>Africa</td>
+          <td>Northern Africa</td>
+          <td>Egypt</td>
+          <td>2023</td>
+          <td>104,258,327</td>
+          <td>$469,090,000,000</td>
+        </tr>
+        <tr>
+          <td>Africa</td>
+          <td>Western Africa</td>
+          <td>Nigeria</td>
+          <td>2023</td>
+          <td>218,541,212</td>
+          <td>$440,777,000,000</td>
+        </tr>
+        <tr>
+          <td>Oceania</td>
+          <td>Australia and New Zealand</td>
+          <td>Australia</td>
+          <td>2023</td>
+          <td>25,687,041</td>
+          <td>$1,552,667,000,000</td>
+        </tr>
+        <tr>
+          <td>Europe</td>
+          <td>Eastern Europe</td>
+          <td>Russia</td>
+          <td>2023</td>
+          <td>145,912,025</td>
+          <td>$2,240,422,000,000</td>
+        </tr>
+        <tr>
+          <td>Asia</td>
+          <td>Western Asia</td>
+          <td>Saudi Arabia</td>
+          <td>2023</td>
+          <td>35,013,414</td>
+          <td>$833,541,000,000</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Pagination -->
+  <div class="pagination-container">
+    <div class="pagination">
+      <button class="btn btn-pagination" disabled>← Previous</button>
+      <span class="page-info">
+        <button class="btn btn-page active">1</button>
+        <button class="btn btn-page">2</button>
+        <button class="btn btn-page">3</button>
+        <span>...</span>
+        <button class="btn btn-page">13</button>
+      </span>
+      <button class="btn btn-pagination">Next →</button>
+    </div>
+    <div class="page-size-selector">
+      <label>Show:</label>
+      <select class="form-select-small">
+        <option value="15">15</option>
+        <option value="25">25</option>
+        <option value="50">50</option>
+        <option value="100">100</option>
+      </select>
+      <span>per page</span>
+    </div>
+  </div>
+</div>

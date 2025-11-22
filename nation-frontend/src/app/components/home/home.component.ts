@@ -22,6 +22,11 @@ export class HomeComponent {
       title: 'Country Statistics',
       description: 'View country statistics with maximum GDP per population ratio',
       route: '/country-statistics'
+    },
+    {
+      title: 'Country Overview',
+      description: 'Comprehensive view with continent, region, population and GDP data with filters',
+      route: '/country-overview'
     }
   ];
 }
